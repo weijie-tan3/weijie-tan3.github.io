@@ -70,8 +70,8 @@
 
 % ==================== SUMMARY ====================
 \section*{SUMMARY}
-$\diamond$ AI \& Software Engineer with 9+ years of experience building production LLM agents, large-scale AI data platforms, and scientific optimisation software
-\sumsep Core engineer on GitHub's internal AI analytics agent (Qubot) and 30+~TB/day Delta Lake ingestion pipelines powering foundational AI model training and Copilot code intelligence
+$\diamond$ AI \& Software Engineer with 9+ years of experience building production LLM agents, distributed cloud data platforms, and scientific optimisation software
+\sumsep Core engineer on GitHub's internal AI analytics agent (Qubot) and high-throughput Delta Lake ingestion pipelines in Go and Apache Kafka
 \sumsep Developed automated aircraft design software at Airbus Defence and Space, cutting design time by 90\%
 \sumsep PhD in Computer Science specialising in machine learning, reinforcement learning, and numerical optimisation, with peer-reviewed publications and open-source tools adopted internationally
 
@@ -81,12 +81,12 @@ $\diamond$ AI \& Software Engineer with 9+ years of experience building producti
 \noindent
 \begin{tabularx}{\textwidth}{@{}>{\itshape\raggedright\arraybackslash}p{3.1cm} X@{}}
 AI \& Agents: &
-  \textbf{Agentic AI \& LLMs:} Multi-Agent Systems, GitHub Copilot SDK, Model Context Protocol (MCP), RAG, Context Engineering, LLM Evaluation \& Benchmarking \newline
+  \textbf{Agentic AI \& LLMs:} Multi-Agent Systems, GitHub Copilot CLI/SDK, Model Context Protocol (MCP), RAG, Context Engineering, LLM Evaluation \& Benchmarking \newline
   \textbf{Machine Learning \& Optimisation:} Reinforcement Learning, PyTorch, Numerical Optimisation, Metaheuristics, Feature Selection \\
 \rowcolor{rowgray}
 Data, Cloud \& Core: &
   \textbf{Programming Languages:} Go, Python, C++, SQL (Trino, Kusto/KQL, PostgreSQL, MySQL), MATLAB, Rust, Java, Bash \newline
-  \textbf{Data \& Cloud Infrastructure:} Delta Lake, Apache Kafka, gRPC/Protobuf, Apache Airflow, dbt, ADLS Gen2, Apache Superset, Azure (OIDC, Managed Identities), Terraform, Docker, Kubernetes, GitHub Actions \\
+  \textbf{Data \& Cloud Infrastructure:} Delta Lake, Apache Kafka, gRPC/Protobuf, Apache Airflow, dbt, ADLS Gen2, Terraform, Docker, Kubernetes, GitHub Actions, Linux \\
 Communication: &
   \textbf{Engineering \& Research:} System architecture design, Live-site reliability \& on-call leadership, Scientific writing (peer-reviewed journals) \newline
   \textbf{Languages:} English (Fluent), Chinese/Mandarin (Native/Fluent), German (Fluent), Malay (Fluent) \\
@@ -97,11 +97,10 @@ Communication: &
 
 \roleheader{GitHub (Microsoft)}{UK}{Software \& AI Engineer}{2024 -- present}
 \begin{itemize}
-  \item \textbf{Qubot AI Analytics Agent \& Self-Serve Platform (\href{https://github.blog/ai-and-ml/github-copilot/how-we-built-an-internal-data-analytics-agent/}{featured on the GitHub Blog}):} Core engineer on GitHub's Copilot-powered analytics agent across Slack, VS~Code, CLI, and Apache Superset, building custom Trino and Kusto MCP query routing, federated bronze\slash silver\slash gold context enrichment (3$\times$ faster query resolution), automated offline agent evaluation, warehouse query budget enforcement, and Azure OIDC privilege-separated GitHub Actions workflows
-  \item \textbf{Large-Scale AI Training Data \& Git Lakehouse Ingestion:} Engineered and operated GitHub's core Git push streaming platform in Go and Kafka, ingesting 30+~TB/day (hundreds of millions of daily events) into ADLS Gen2 Delta Lake to power foundational AI model training, Copilot code intelligence, and security analytics
-  \item \textbf{Open-Source Delta Lake Backend (\texttt{rivian/delta-go}):} Built and upstreamed the native Azure ADLS Gen2 storage backend with lock-free atomic rename commits, replacing linear commit-log replay with binary search and Blob prefix listing to cut checkpoint probe latency on multi-thousand-commit logs from 11s to 140ms (80$\times$ speedup)
-  \item \textbf{Multi-Million Repository Backfill \& Live-Site Reliability:} Re-architected the distributed repository backfiller using dynamic gRPC commit resolution to backfill tens of millions of repositories for AI training, and led live-site reliability engineering through an 8$\times$ public push traffic surge
-  \item \textbf{Cross-Tenant Data Platform \& GDPR Compliance:} Built cross-tenant enterprise data-sharing pipelines (Terraform, dbt, Airflow, Trino) with ABAC-scoped storage across product divisions, and shipped an automated RBAC-locked GDPR/DSR hard-delete compliance pipeline
+  \item \textbf{Qubot AI Analytics Agent (\href{https://github.blog/ai-and-ml/github-copilot/how-we-built-an-internal-data-analytics-agent/}{featured on the GitHub Blog}):} Core engineer on GitHub's Copilot-powered data analytics agent across Slack, VS~Code, and the Copilot CLI, building custom Trino and Kusto MCP query routing, federated bronze\slash silver\slash gold context enrichment (3$\times$ faster query resolution), and automated offline evaluation benchmarking
+  \item \textbf{Open-Source Delta Lake Backend (\href{https://github.com/rivian/delta-go/pull/342}{\texttt{rivian/delta-go}}):} Built and upstreamed the native Azure ADLS Gen2 storage backend in Go with lock-free atomic rename commits, replacing linear commit-log replay with binary search and Blob prefix listing to cut checkpoint probe latency from 11s to 140ms (80$\times$ speedup)
+  \item \textbf{Distributed Git Data Lakehouse Ingestion:} Engineered and operated high-throughput streaming and backfill pipelines in Go, Apache Kafka, and gRPC, ingesting Git repository events into ADLS Gen2 Delta Lake for downstream analytics and AI workloads
+  \item \textbf{Enterprise Data Platform \& Privacy Compliance:} Built automated data-warehouse pipelines and privacy/GDPR compliance workflows using Terraform, dbt, Apache Airflow, and Trino
 \end{itemize}
 
 \vspace{0.35em}
