@@ -1,0 +1,174 @@
+\documentclass[10pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=1.75cm, top=1.35cm, bottom=1.35cm]{geometry}
+\usepackage{setspace}
+\usepackage{enumitem}
+\usepackage{tabularx}
+\usepackage[table]{xcolor}
+\usepackage{titlesec}
+\usepackage{pifont}
+\usepackage{amssymb}
+\usepackage[colorlinks=true, urlcolor=blue!70!black, linkcolor=blue!70!black]{hyperref}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setstretch{1.06}
+
+\definecolor{rowgray}{HTML}{F2F2F2}
+
+% Section formatting matching Sara's CV template
+\titleformat{\section}
+  {\normalsize\bfseries}
+  {}
+  {0em}
+  {}
+  [\vspace{-0.7em}\rule{\textwidth}{0.4pt}]
+\titlespacing*{\section}{0pt}{0.9em}{0.3em}
+
+% Custom bullet symbol matching Sara's small dot
+\setlist[itemize]{
+  label={\tiny\raisebox{0.25ex}{\textbullet}},
+  leftmargin=1.8em,
+  itemsep=0.12em,
+  topsep=0.2em,
+  parsep=0pt
+}
+
+\setlist[enumerate]{
+  label={\arabic*)},
+  leftmargin=1.8em,
+  itemsep=0.15em,
+  topsep=0.2em,
+  parsep=0pt
+}
+
+\newcommand{\hdrsep}{\hspace{1.2em}}
+\newcommand{\hdrsym}{\ding{71}\hspace{0.4em}}
+\newcommand{\sumsep}{\hspace{0.3em}$\diamond$\hspace{0.3em}}
+
+\newcommand{\roleheader}[4]{%
+  \noindent\textbf{#1} \hfill \textbf{#2}\\
+  \textit{#3} \hfill \textit{#4}\par
+}
+
+\begin{document}
+
+% ==================== HEADER ====================
+{\LARGE Weijie Tan}\\[0.6em]
+\hdrsym \href{mailto:weijie.tan3@gmail.com}{weijie.tan3@gmail.com} \hdrsep
+\hdrsym +44 (0) 7739 469 186 \hdrsep
+\hdrsym UK\\[0.25em]
+\hdrsym Permitted to work in the UK without visa sponsorship\\[0.25em]
+\hdrsym \href{https://weijie-tan3.github.io}{https://weijie-tan3.github.io} \hdrsep
+\hdrsym \href{https://github.com/weijie-tan3}{https://github.com/weijie-tan3}
+
+\vspace{0.3em}
+\noindent\rule{\textwidth}{1pt}
+
+% ==================== SUMMARY ====================
+\section*{SUMMARY}
+$\diamond$ AI \& Software Engineer with 9+ years of experience building production LLM agents, distributed cloud data platforms, and scientific optimisation software
+\sumsep Core engineer on GitHub's internal AI analytics agent (Qubot) and high-throughput Delta Lake ingestion pipelines in Go and Apache Kafka
+\sumsep Developed automated aircraft design software at Airbus Defence and Space, cutting design time by 90\%
+\sumsep PhD in Computer Science specialising in machine learning, reinforcement learning, and numerical optimisation, with peer-reviewed publications and open-source tools adopted internationally
+
+% ==================== SKILLS ====================
+\section*{SKILLS}
+\renewcommand{\arraystretch}{1.35}
+\noindent
+\begin{tabularx}{\textwidth}{@{}>{\itshape\raggedright\arraybackslash}p{3.1cm} X@{}}
+AI \& Agents: &
+  \textbf{Agentic AI \& LLMs:} Multi-Agent Systems, GitHub Copilot CLI/SDK, Model Context Protocol (MCP), RAG, Context Engineering, LLM Evaluation \& Benchmarking \newline
+  \textbf{Machine Learning \& Optimisation:} Reinforcement Learning, PyTorch, Numerical Optimisation, Metaheuristics, Feature Selection \\
+\rowcolor{rowgray}
+Data, Cloud \& Core: &
+  \textbf{Programming Languages:} Go, Python, C++, SQL (Trino, Kusto/KQL, PostgreSQL, MySQL), MATLAB, Rust, Java, Bash \newline
+  \textbf{Data \& Cloud Infrastructure:} Delta Lake, Apache Kafka, gRPC/Protobuf, Apache Airflow, dbt, ADLS Gen2, Terraform, Docker, Kubernetes, GitHub Actions, Linux \\
+Communication: &
+  \textbf{Engineering \& Research:} System architecture design, Live-site reliability \& on-call leadership, Scientific writing (peer-reviewed journals) \newline
+  \textbf{Languages:} English (Fluent), Chinese/Mandarin (Native/Fluent), German (Fluent), Malay (Fluent) \\
+\end{tabularx}
+
+% ==================== WORK EXPERIENCE ====================
+\section*{WORK EXPERIENCE}
+
+\roleheader{GitHub (Microsoft)}{UK}{Software \& AI Engineer}{2024 -- present}
+\begin{itemize}
+  \item \textbf{Qubot AI Analytics Agent (\href{https://github.blog/ai-and-ml/github-copilot/how-we-built-an-internal-data-analytics-agent/}{featured on the GitHub Blog}):} Core engineer on GitHub's Copilot-powered data analytics agent across Slack, VS~Code, and the Copilot CLI, building custom Trino and Kusto MCP query routing, federated bronze\slash silver\slash gold context enrichment (3$\times$ faster query resolution), and automated offline evaluation benchmarking
+  \item \textbf{Open-Source Delta Lake Backend (\href{https://github.com/rivian/delta-go/pull/342}{\texttt{rivian/delta-go}}):} Built and upstreamed the native Azure ADLS Gen2 storage backend in Go with lock-free atomic rename commits, replacing linear commit-log replay with binary search and Blob prefix listing to cut checkpoint probe latency from 11s to 140ms (80$\times$ speedup)
+  \item \textbf{Distributed Git Data Lakehouse Ingestion:} Engineered and operated high-throughput streaming and backfill pipelines in Go, Apache Kafka, and gRPC, ingesting Git repository events into ADLS Gen2 Delta Lake for downstream analytics and AI workloads
+  \item \textbf{Enterprise Data Platform \& Privacy Compliance:} Built automated data-warehouse pipelines and privacy/GDPR compliance workflows using Terraform, dbt, Apache Airflow, and Trino
+\end{itemize}
+
+\vspace{0.35em}
+\roleheader{University of Sheffield}{Sheffield, UK}{Research Assistant}{Aug 2023 -- Mar 2024}
+\begin{itemize}
+  \item Developed quantitative biomedical data analysis and visualisation software in MATLAB and Python, resulting in peer-reviewed journal publication and adoption across international research laboratories
+  \item Maintained open-source releases on GitHub, resolving user-reported issues to ensure analytical accuracy and cross-platform reliability
+\end{itemize}
+
+\vspace{0.35em}
+\roleheader{University of Nottingham}{Nottingham, UK}{Early Career Researcher (PhD)}{Sept 2020 -- June 2024}
+\begin{itemize}
+  \item Integrated machine learning and reinforcement learning with metaheuristic optimisation algorithms in Python, improving optimisation convergence performance by 32\%
+  \item Conducted large-scale statistical benchmarking to identify algorithmic bottlenecks and built interactive Plotly\slash Dash visualisation dashboards
+  \item Deployed local GitLab CI pipelines to automate testing and benchmarking across proprietary simulation toolchains
+\end{itemize}
+
+\vspace{0.35em}
+\roleheader{RISC Software GmbH / Airbus Defence and Space}{Germany}{Software Engineer}{Jan 2019 -- Sept 2020}
+\begin{itemize}
+  \item Developed and deployed fully automated aircraft structural design and optimisation software in C++, Python, and Qt at Airbus, reducing design cycle time by 90\% (saving 1 person-month per aircraft design)
+  \item Enhanced aerodynamic and structural performance calculation models, led end-to-end validation testing, and provided direct engineering support to Airbus design teams
+\end{itemize}
+
+\vspace{0.35em}
+\roleheader{Robert Bosch GmbH Research Centre}{Germany}{Software Engineer Intern}{Sept 2017 -- Feb 2018}
+\begin{itemize}
+  \item Built an interactive Python\slash Bokeh web application integrating finite element simulations to standardise adhesive joint design analysis at Bosch, reducing physical testing requirements by 50\%
+\end{itemize}
+
+% ==================== PUBLICATIONS ====================
+\section*{SELECTED PUBLICATIONS \& ENGINEERING ARTICLES}
+\begin{enumerate}
+  \item Vasirani, M., \& Joseph, C. (2026). \href{https://github.blog/ai-and-ml/github-copilot/how-we-built-an-internal-data-analytics-agent/}{How we built an internal data analytics agent}. \textit{\textbf{The GitHub Blog}} (\textit{Qubot engineering team: \underline{\textbf{Weijie Tan}}, T.~Tschuemperlin, V.~Anamaneni}).
+  \item Tan, S. E., \underline{\textbf{Tan, W.}}, Fisher, K. H., \& Strutt, D. (2021). QuantifyPolarity, a new tool-kit for measuring planar polarized protein distributions and cell properties in developing tissues. \textit{\textbf{Development}}, 148(18), dev198952.
+  \item Corrado, G., Ntourmas, G., Sferza, M., \underline{\textbf{Tan, W.}}, Traiforos, N., Arteiro, A., \dots\ \& Turner, T. (2022). Recent progress, challenges and outlook for multidisciplinary structural optimization of aircraft and aerial vehicles. \textit{\textbf{Progress in Aerospace Sciences}}, 135, 100861.
+  \item \underline{\textbf{Tan, W.}}, Brown, L., \& \"Ozcan, E. Exact and Metaheuristic Algorithms for a Novel Aircraft Joint Configuration Problem: A Comparative Analysis. \textit{(Under review)}
+  \item \underline{\textbf{Tan, W.}}, Brown, L., \& \"Ozcan, E. Feature-Guided Adaptive Simulated Annealing for Combinatorial Optimisation. \textit{(In preparation)}
+\end{enumerate}
+
+% ==================== EDUCATION ====================
+\section*{EDUCATION}
+
+\roleheader{University of Nottingham}{Nottingham, UK}{PhD in Computer Science}{2020 -- 2024}
+\begin{itemize}
+  \item Research focus: Machine learning-assisted metaheuristics and multidisciplinary aircraft structural optimisation
+\end{itemize}
+
+\vspace{0.25em}
+\roleheader{Aachen University of Applied Sciences (FH Aachen)}{Aachen, Germany}{B.Eng. in Mechanical Engineering}{2014 -- 2018}
+\begin{itemize}
+  \item Grade: 1.0 / 5.0 (Equivalent GPA 4.0), awarded University Honour Plaque
+\end{itemize}
+
+\vspace{0.25em}
+\roleheader{First City University College}{Malaysia}{Western Australian Certificate of Education (AUSMAT)}{2013}
+\begin{itemize}
+  \item ATAR Rank: 99.90 / 100 (Equivalent to A-Levels)
+\end{itemize}
+
+% ==================== AWARDS ====================
+\section*{SELECTED AWARDS}
+\begin{itemize}
+  \item Recipient of Marie Sk\l{}odowska-Curie Actions ITN Fellowship (2018 -- 2022)
+  \item Recipient of Honour Plaque from Aachen University of Applied Sciences (2018)
+  \item Recipient of Malaysia Public Service Department (JPA) Full Academic Scholarship (2012 -- 2018)
+  \item Special General Award \& Certificate of Distinction in Mathematics Specialist, AUSMAT WACE (2013)
+  \item National Team Member, International Mathematical Olympiad Training Camp, Malaysia (2010 -- 2011)
+\end{itemize}
+
+\end{document}

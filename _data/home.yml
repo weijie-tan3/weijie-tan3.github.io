@@ -1,0 +1,188 @@
+# Content for the single-page homepage (_layouts/home.liquid).
+# Name comes from first_name / middle_name / last_name in _config.yml.
+# Images are relative to assets/img/. Icons are Font Awesome 6 classes (https://fontawesome.com/icons).
+
+profile:
+  image: weijie_tan.jpg
+  badge: AI & Software Engineer
+  tags:
+    - { icon: fab fa-github, text: GitHub (Microsoft) }
+    - { icon: fas fa-robot, text: Agentic AI & MCP }
+    - { icon: fas fa-database, text: Distributed Data Systems }
+    - { icon: fas fa-brain, text: ML & Optimisation }
+    - { icon: fas fa-graduation-cap, text: Computer Science PhD }
+  # The bio text itself is the body of _pages/about.md.
+  # Optional highlighted call-out under the bio. Leave empty to hide.
+  callout:
+
+socials:
+  - { title: Email, icon: fas fa-envelope, url: "mailto:weijie.tan3@gmail.com", color: "#EA4335" }
+  - { title: GitHub, icon: fab fa-github, url: "https://github.com/weijie-tan3", color: "#333333" }
+
+# Navbar CV link. Use a site path (e.g. /cv/) or a PDF (e.g. /assets/pdf/cv.pdf). Leave empty to hide.
+cv_url: /assets/pdf/WeijieTan_CV.pdf
+
+# Number of news items shown before "Show More".
+news_visible: 5
+news:
+  - icon: "🤖"
+    date: 2026
+    text: >-
+      Our engineering article <a href="https://github.blog/ai-and-ml/github-copilot/how-we-built-an-internal-data-analytics-agent/"><em>How we built an internal data analytics agent</em></a>
+      on <span class="highlight">Qubot</span> was published on <span class="venue">The GitHub Blog</span>.
+  - icon: "⚡"
+    date: 2025
+    text: >-
+      Built and upstreamed the native Azure ADLS Gen2 storage backend in open-source <a href="https://github.com/rivian/delta-go/pull/342"><em>rivian/delta-go</em></a>,
+      cutting Delta Lake checkpoint probe latency by <span class="highlight">80x</span> (11s to 140ms).
+  - icon: "💼"
+    date: 2024
+    text: >-
+      Joined <span class="highlight">GitHub (Microsoft)</span> as a Software &amp; AI Engineer, working on Copilot-powered data agents
+      and distributed Delta Lake platforms.
+  - icon: "🎓"
+    date: 2024
+    text: >-
+      Completed my <span class="highlight">PhD in Computer Science</span> at the University of Nottingham as a Marie Skłodowska-Curie Actions ITN Fellow.
+  - icon: "📄"
+    date: 2022
+    text: >-
+      Co-authored <a href="https://doi.org/10.1016/j.paerosci.2023.100903">review paper</a> on multidisciplinary structural optimisation of aircraft and aerial vehicles in
+      <span class="venue">Progress in Aerospace Sciences</span>.
+  - icon: "🛠️"
+    date: 2021
+    text: >-
+      Released <a href="https://doi.org/10.1242/dev.198952"><em>QuantifyPolarity</em></a>, an open-source toolkit for quantifying planar cell polarity and morphology,
+      published in <span class="venue">Development</span>.
+
+# Publications are shown as a horizontal card slider.
+# authors: HTML allowed; wrap your own name in <span class="me">...</span>.
+# idea: optional one-line summary shown when hovering/tapping the lightbulb.
+# Add links as e.g. - { name: Paper, icon: fas fa-file-pdf, url: "https://..." } and an image under assets/img/.
+# figures: thumbnail(s) at the top of the card (click to enlarge); figure_source is appended to each caption.
+publications:
+  - title: "How we built an internal data analytics agent"
+    venue: The GitHub Blog 2026
+    authors: 'Matteo Vasirani, Cynthia Joseph — <em>Qubot Engineering Team: <span class="me">Weijie Tan</span>, Tobias Tschuemperlin, Vamsi Anamaneni</em>'
+    idea: Copilot-powered analytics agent with federated bronze/silver/gold context enrichment and custom Trino and Kusto MCP servers (3x faster query resolution).
+    links:
+      - { name: Blog Post, icon: fas fa-globe, url: "https://github.blog/ai-and-ml/github-copilot/how-we-built-an-internal-data-analytics-agent/" }
+    figure_source: The GitHub Blog (2026)
+    figures:
+      - src: publications/qubot-architecture.png
+        caption: "Architecture of the Qubot analytics agent across Slack, VS Code, Copilot CLI, federated context layer, and Trino/Kusto MCP query engines."
+  - title: "QuantifyPolarity, a new tool-kit for measuring planar polarized protein distributions and cell properties in developing tissues"
+    venue: Development 2021
+    authors: 'Sara S. E. Tan, <span class="me">Weijie Tan</span>, Katherine H. Fisher, David Strutt'
+    idea: Open-source image analysis software for quantifying planar polarity and cell properties, adopted by research institutions worldwide.
+    links:
+      - { name: Paper, icon: fas fa-file-pdf, url: "https://doi.org/10.1242/dev.198952" }
+      - { name: Download, icon: fab fa-github, url: "https://github.com/Sara-Tan/QuantifyPolarity" }
+      - { name: Video, icon: fab fa-youtube, url: "https://www.youtube.com/watch?v=SBmG2YnCpcI" }
+    figure_source: Tan et al., Development (2021), open access
+    figures:
+      - src: publications/dev21-fig5.jpg
+        caption: "Fig. 5: QuantifyPolarity graphical user interface for quantification of planar cell polarity and cell shape."
+      - src: publications/quantifypolarity-video.jpg
+        caption: "QuantifyPolarity single image cell polarity and shape analysis tutorial"
+        video: "https://www.youtube.com/watch?v=SBmG2YnCpcI"
+  - title: "Recent progress, challenges and outlook for multidisciplinary structural optimization of aircraft and aerial vehicles"
+    venue: Progress in Aerospace Sciences 2022
+    authors: 'G. Corrado, G. Ntourmas, M. Sferza, <span class="me">Weijie Tan</span>, N. Traiforos, A. Arteiro, et al.'
+    idea: Comprehensive review of aeroelastic tailoring, structural sizing, and multidisciplinary design optimisation architectures for modern aircraft.
+    links:
+      - { name: Paper, icon: fas fa-file-pdf, url: "https://doi.org/10.1016/j.paerosci.2023.100903" }
+    figure_source: Corrado et al., Progress in Aerospace Sciences (2022)
+    figures:
+      - src: publications/paerosci22-struct.jpg
+        caption: "Multidisciplinary structural and aeroelastic optimisation across wing and fuselage assemblies."
+  - title: "Exact and Metaheuristic Algorithms for a Novel Aircraft Joint Configuration Problem: A Comparative Analysis"
+    venue: Under Review
+    authors: '<span class="me">Weijie Tan</span>, Louise Brown, Ender Özcan'
+    idea: Formulates a combinatorial aircraft structural joint configuration problem and benchmarks exact solvers against adaptive metaheuristics.
+  - title: "Feature-Guided Adaptive Simulated Annealing for Combinatorial Optimisation"
+    venue: In Preparation
+    authors: '<span class="me">Weijie Tan</span>, Louise Brown, Ender Özcan'
+    idea: Combines feature selection and reinforcement learning with simulated annealing, improving optimisation convergence by 32%.
+
+# Selected projects grid. image is relative to assets/img/ (falls back to icon).
+projects:
+  - title: Qubot — AI Data Analytics Agent
+    year: 2026
+    image: projects/qubot-architecture.png
+    desc: GitHub's internal Copilot-powered data analytics agent across Slack, VS Code, and the Copilot CLI. Built with a federated bronze/silver/gold context layer, automated evaluation benchmarking, and custom Trino and Kusto MCP query engines.
+    links:
+      - { name: GitHub Blog, icon: fas fa-globe, url: "https://github.blog/ai-and-ml/github-copilot/how-we-built-an-internal-data-analytics-agent/" }
+  - title: Open-Source Delta Lake ADLS Gen2 Backend (rivian/delta-go)
+    year: 2025
+    icon: fas fa-database
+    desc: Native Azure ADLS Gen2 storage backend for Delta Lake in Go with lock-free atomic rename commits, binary-search version discovery, and Blob prefix listing (80x faster checkpoint discovery).
+    links:
+      - { name: delta-go PR, icon: fab fa-github, url: "https://github.com/rivian/delta-go/pull/342" }
+  - title: Trino & Fabric RTI Model Context Protocol (MCP) Servers
+    year: 2025
+    icon: fas fa-plug
+    desc: Open-source MCP server implementations enabling LLM agents to inspect schemas and route analytical queries across Kusto real-time telemetry and Trino lakehouse tables.
+    links:
+      - { name: trino-mcp, icon: fab fa-github, url: "https://github.com/weijie-tan3/trino-mcp" }
+      - { name: fabric-rti-mcp, icon: fab fa-github, url: "https://github.com/weijie-tan3/fabric-rti-mcp" }
+  - title: ML & Reinforcement Learning-Guided Metaheuristic Optimiser
+    year: 2024
+    icon: fas fa-brain
+    desc: Python framework integrating feature selection and reinforcement learning with simulated annealing and metaheuristics, boosting combinatorial optimisation convergence by 32%.
+  - title: QuantifyPolarity, a Biological Image Analysis Software
+    year: 2021
+    image: projects/quantifypolarity.jpg
+    desc: Open-source software that automatically quantifies planar protein distributions and cellular morphology in developing tissues, adopted by research institutions worldwide.
+    links:
+      - { name: Paper, icon: fas fa-file-pdf, url: "https://doi.org/10.1242/dev.198952" }
+      - { name: Download, icon: fab fa-github, url: "https://github.com/Sara-Tan/QuantifyPolarity" }
+      - { name: Video, icon: fab fa-youtube, url: "https://www.youtube.com/watch?v=SBmG2YnCpcI" }
+  - title: Automated Aircraft Structural Design & Sizing Pipeline
+    year: 2020
+    image: projects/autoape-wing.jpg
+    desc: End-to-end automated aeroelastic aircraft structural design and optimisation software in C++, Python, and Qt deployed at Airbus Defence and Space, cutting design cycle time by 90%.
+
+# Experience & education timeline (most recent first). logo is optional (falls back to icon).
+experience_title: Experience & Education
+experience:
+  - title: Software & AI Engineer
+    org: GitHub (Microsoft)
+    url: "https://github.com/"
+    icon: fab fa-github
+    period: 2024 - Present
+    current: true
+    desc: Core engineer on the Qubot AI analytics agent (Copilot CLI/SDK, Trino & Kusto MCP servers, federated context layer), distributed Delta Lake ingestion in Go and Kafka, and enterprise data platform engineering.
+  - title: Research Assistant
+    org: University of Sheffield
+    url: "https://www.sheffield.ac.uk/"
+    icon: fas fa-microscope
+    period: 2023 - 2024
+    desc: Quantitative biomedical data analysis and visualisation software in MATLAB and Python, open-source maintenance of QuantifyPolarity.
+  - title: Early Career Researcher & PhD in Computer Science
+    org: University of Nottingham
+    url: "https://www.nottingham.ac.uk/"
+    icon: fas fa-graduation-cap
+    period: 2020 - 2024
+    desc: Marie Skłodowska-Curie Actions ITN Fellow researching machine learning and reinforcement learning-assisted metaheuristics for multidisciplinary aircraft structural optimisation.
+  - title: Software Engineer
+    org: RISC Software GmbH / Airbus Defence and Space
+    url: "https://www.airbus.com/"
+    icon: fas fa-plane
+    period: 2019 - 2020
+    desc: Developed and deployed automated aircraft structural design and optimisation software in C++, Python, and Qt at Airbus, reducing design cycle time by 90%.
+  - title: B.Eng. in Mechanical Engineering (Grade 1.0 / Honour Plaque)
+    org: Aachen University of Applied Sciences (FH Aachen)
+    url: "https://www.fh-aachen.de/"
+    icon: fas fa-graduation-cap
+    period: 2014 - 2018
+    desc: Graduated with top distinction (1.0 / 5.0, equivalent GPA 4.0) and completed a Software Engineering Internship at Robert Bosch GmbH Research Centre.
+
+awards:
+  - { icon: "🏆", text: "Marie Skłodowska-Curie Actions ITN Fellowship (2018–2022)" }
+  - { icon: "🥇", text: "University Honour Plaque, Aachen University of Applied Sciences (2018)" }
+  - { icon: "🏆", text: "Malaysia Public Service Department (JPA) Full Academic Scholarship (2012–2018)" }
+  - { icon: "🏅", text: "Special General Award & Distinction in Mathematics Specialist, AUSMAT WACE, ATAR 99.90 (2013)" }
+  - { icon: "🧮", text: "National Team Member, International Mathematical Olympiad Training Camp, Malaysia (2010–2011)" }
+
+footer: Built with <i class="fas fa-heart"></i> using Jekyll.
