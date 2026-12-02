@@ -96,14 +96,6 @@ publications:
     figures:
       - src: publications/paerosci22-struct.jpg
         caption: "Multidisciplinary structural and aeroelastic optimisation across wing and fuselage assemblies."
-  - title: "Exact and Metaheuristic Algorithms for a Novel Aircraft Joint Configuration Problem: A Comparative Analysis"
-    venue: Under Review
-    authors: '<span class="me">Weijie Tan</span>, Louise Brown, Ender Özcan'
-    idea: Formulates a combinatorial aircraft structural joint configuration problem and benchmarks exact solvers against adaptive metaheuristics.
-  - title: "Feature-Guided Adaptive Simulated Annealing for Combinatorial Optimisation"
-    venue: In Preparation
-    authors: '<span class="me">Weijie Tan</span>, Louise Brown, Ender Özcan'
-    idea: Combines feature selection and reinforcement learning with simulated annealing, improving optimisation convergence by 32%.
 
 # Selected projects grid. image is relative to assets/img/ (falls back to icon).
 projects:
